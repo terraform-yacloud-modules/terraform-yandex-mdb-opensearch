@@ -1,3 +1,7 @@
+## v1.47.0 - 2026-11-29
+### Features
+- fdc2764 feat: add SAML auth settings and disk size in GiB ([#98](https://github.com/terraform-yacloud-modules/terraform-yandex-mdb-opensearch/pull/98))
+
 ## v1.46.0 - 2026-11-18
 ### Miscellaneous
 - aeba9fd ci: run semver job only on push to main ([#97](https://github.com/terraform-yacloud-modules/terraform-yandex-mdb-opensearch/pull/97))
